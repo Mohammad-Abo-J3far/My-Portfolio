@@ -1,0 +1,36 @@
+محمد عوض العموري – مهندس برمجيات
+أنا مهندس برمجيات متخصص في صيانة الستراكتشرات المعقدة للمشاريع والمنصات الضخمة، مع خبرة واسعة في تخطيط وتنفيذ الفيتشرات عالية التعقيد سواء في مشاريع أبدأها من الصفر أو في أنظمة قائمة أساهم في إعادة هيكلتها ورفع كفاءتها إلى مستويات أعلى بكثير.
+
+بشخصيتي الجادة وانخراطي السريع، أستطيع فهم أي نظام برمجي والدخول إلى عمقه، امتلاك مفاتيحه، وتحويل إجراءات التطوير فيه إلى ممارسات أكثر صلابة وتنظيماً. عملي لا يقتصر على التنفيذ فحسب، بل يمتد إلى تدريب الفرق على أفضل الممارسات، وإعادة تشكيل البنية الداخلية للمشاريع من خلال بناء Core Shared Components ونماذج موحدة ترفع الأداء وتعزز المرونة.
+
+إلى جانب ذلك، أعمل كـ Frontend Developer من المستوى النهائي بخبرة 8 سنوات، متمكن من React, Next.js, Tailwind, TypeScript, JavaScript، مع خبرة طويلة مع المكتبات القديمة والحديثة وتجارب عملية في بناء مكتبات خاصة.
+أنا لا أقبل أبداً بوجود مشاكل في UI/UX وأعتبر إصلاحها واجباً أساسياً، سواء عند تنفيذي للفيتشرات أو أثناء مراجعة أكواد الفريق، حيث أتتبع كل عنصر في الواجهة للتأكد من تقديم تجربة مثالية.
+
+عملت على مشاريع متعددة منها منصات التتبع بالزمن الحقيقي لحركة المركبات والأشخاص، الأنظمة الطبية لمراقبة الحساسات الحيوية، وأنظمة الفنادق متعددة الأفرع.
+تاريخي المهني مقسم إلى مرحلتين:
+- 3 سنوات بين تطوير الواجهات الأمامية والتحليل المبدئي للأنظمة.
+- 5 سنوات مليئة بالإنجازات، جمعت بين قيادة التحليل والتنفيذ العملي وصناعة الحلول مباشرة ضمن الفرق.
+
+أعتبر تحسين الأداء (Performance Optimization) وتحويل أي مشروع إلى نسخة أكثر كفاءة أحد أهم أهدافي، وأستخدم في التحليل أدوات مثل StarUML و Enterprise Architect. في التطوير، أعتمد على أدوات متقدمة مثل WebStorm وأسعى قريباً للاعتماد على Windsurf لما يوفره من ذكاء اصطناعي داعم لضبط هيكلة المشاريع وحماية الـ Core Components من التعديلات العشوائية.
+
+شخصيتي في العمل تقوم على الانضباط والصرامة، وأحد شعاراتي التي يعرفها فريقي جيداً:
+"لماذا لم تلتزم بالخطة؟"
+
+
+Mohammad Awad Al-Amouri – Software Engineer
+I am a Software Engineer specialized in maintaining and restructuring complex architectures for large-scale platforms, with strong expertise in designing and implementing highly complex features, whether starting projects from scratch or joining them at later stages to enhance and elevate their performance.
+
+With my serious and disciplined work style, I can quickly immerse myself in any software system, understand its requirements, and transform its development practices into more efficient and sustainable ones. My role goes beyond coding—I also train teams on best practices, reshape project structures, and build Core Shared Components to ensure scalability, performance, and consistency across all modules.
+
+As a Senior Frontend Developer with 8 years of experience, I am highly skilled in React, Next.js, Tailwind, TypeScript, and JavaScript, with deep familiarity with both legacy and modern libraries, and hands-on experience in building custom libraries.
+I never compromise on UI/UX quality—fixing design flaws is a must for me, whether while implementing new features or during code reviews, where I track every component to guarantee the best possible user experience.
+
+I have worked on various systems including real-time tracking platforms for vehicles and people, medical monitoring systems connected to sensors, and large-scale hotel management platforms.
+My career journey is split into two main phases:
+- 3 years divided between frontend development and system analysis.
+- 5 years of achievements where I simultaneously led analysis and development, directly engineering solutions within teams.
+
+Performance optimization is one of my core strengths, and I rely on tools like StarUML and Enterprise Architect for system analysis. For development, I use WebStorm and plan to adopt Windsurf to leverage its AI-powered capabilities for maintaining project structures and safeguarding core components.
+
+My work philosophy is rooted in discipline and precision, and one of my well-known mottos within teams is:
+"Why didn’t you stick to the plan?"

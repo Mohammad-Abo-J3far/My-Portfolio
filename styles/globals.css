@@ -1,0 +1,471 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Dark Mode - High Contrast Professional Scheme (DEFAULT) */
+  --moz-background-transparent: #1e293b99;
+
+  --heading-color: #ffffff;
+  --surface-color: #1e293b;
+  /* Hero card surface: transparent in dark (text sits on the 50% black overlay, as before) */
+  --hero-surface: transparent;
+
+  --color-bg: #0f172a;
+  --color-bg-sidebar: #1e293b;
+  --color-bg-footer: #111827;
+  --color-text: #f1f5f9;
+
+  --color-border-footer: #374151;
+  --color-main: #ffffff;
+  --color-main1: #f1f5f9;
+  --color-main2: #d1d5db;
+
+  --color-primary: #3b82f6;
+  --color-primary2: #6366f1;
+  --color-accent: #06b6d4;
+  --color-success: #10b981;
+  --color-whatsappLabel: #ffffff;
+  --color-sendMessageLabel: #ffffff;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+
+  --color-secondary2: #d1d5db;
+  --color-border: #374151;
+  --color-border-hover: #4b5563;
+  --color-border-focus: #3b82f6;
+
+  --color-icon-nor: #f1f5f9;
+  --color-harsh-border: #4b5563;
+  --pattern-fg: color-mix(in oklab, var(--color-harsh-border) 20%, transparent);
+
+  /* High Contrast Gradients */
+  /* T-04: backgrounds behind white text, one shade darker per stop (white >= 4.5:1) */
+  --gradient-primary: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+  --gradient-secondary: linear-gradient(135deg, #1e293b 0%, #374151 100%);
+  --gradient-accent: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+  /* T-04: accent gradient used as a FILL behind white text only (.bg-gradient-accent-fill) */
+  --gradient-accent-fill: linear-gradient(135deg, #0e7490 0%, #155e75 100%);
+  /* T-04 (owner-intent ruling): gradient TEXT on dark surfaces needs the next LIGHTER shade per stop
+     (was #3b82f6 -> #6366f1 and #06b6d4 -> #0891b2; >= 4.5:1 on the dark glass card and footer) */
+  --gradient-primary-text: linear-gradient(135deg, #60a5fa 0%, #818cf8 100%);
+  --gradient-accent-text: linear-gradient(135deg, #22d3ee 0%, #06b6d4 100%);
+  /* T-04 (owner-intent ruling): primary used as TEXT on dark surfaces / as a FILL behind white text */
+  --color-primary-text: #60a5fa;
+  --color-primary-fill: #2563eb;
+  /* T-04: accent used as TEXT (hero typed role, light theme only); dark keeps the accent value */
+  --color-accent-text: #06b6d4;
+  /* T-04: status alerts - a real 20% tint (Tailwind cannot apply /20 to a var() colour) + AA text on it */
+  --color-success-bg: rgb(16 185 129 / 0.2);
+  --color-success-text: #34d399;
+  --color-error-bg: rgb(239 68 68 / 0.2);
+  --color-error-text: #fca5a5;
+
+  /* Enhanced shadows for depth */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.2);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.2);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.4), 0 8px 10px -6px rgb(0 0 0 / 0.3);
+  --shadow-glow: 0 0 30px rgb(59 130 246 / 0.5);
+
+  /* Glass variables (dark default) */
+  --glass-bg: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.18);
+}
+
+/* Sidebar layout tokens (spec §5.3, "Sidebar fit"): single source of truth.
+   --sidebar-w: width of the static desktop sidebar (lg and up) and therefore the offset of the
+     content, the footer and the side pattern (components/Layout). Below 560px of height the nav
+     switches to two columns (components/Layout/Sidebar), which need at least 20rem.
+   --sidebar-fit-u: 0 while the SIDEBAR is at most 640px high, rising linearly to 1 at 1120px; the
+     sidebar writes its height-dependent sizes as clamp(F, F + var(--sidebar-fit-u) * G, C).
+     It is written in cqh: var() substitutes it where it is used, so it resolves against the
+     sidebar's size container (the aside) -- only use it inside the aside. Unlike 100vh, this follows
+     the drawer's visible height on phones while the browser toolbar is showing.
+   Keep 640 / 559 in sync with the height-tier @container variants in components/Layout/Sidebar/index.jsx.
+   The desktop widening below stays a viewport media query: a desktop sidebar is exactly viewport-high.
+   --sidebar-toggle-clear: the strip a phone drawer (below 440px wide) leaves free for the open close (X)
+     toggle (components/Shared/sidebar-icon-toggle): 0.5rem inset + 2.5rem + 2px button (p-2, 1.5rem icon,
+     1px border each side) + 0.25rem daylight, so the toggle never covers the drawer. */
+:root {
+  --sidebar-w: 25vw;
+  --sidebar-fit-u: calc(max(0px, 100cqh - 640px) / 480);
+  --sidebar-toggle-clear: calc(3.25rem + 2px);
+}
+@media (min-width: 1280px) {
+  :root { --sidebar-w: 20vw; }
+}
+@media (min-width: 1024px) and (max-height: 559px) {
+  :root { --sidebar-w: max(20vw, 20rem); }
+}
+
+/* Fallback for browsers without container queries (Chrome < 105, Safari < 16, Firefox < 110). There
+   100cqh is not a unit, so every clamp(... var(--sidebar-fit-u) ...) would be invalid at computed-value
+   time (padding 0, collapsed gaps, no photo ring size), and the @container tiers never apply. Rebuild the
+   ramp from the viewport height (the pre-container behaviour: right on desktop, where the sidebar is
+   exactly viewport-high) and mirror the two height tiers of components/Layout/Sidebar as max-height media
+   rules on its data-sidebar-* hooks. !important + the #sidebar-drawer id beat the Tailwind utilities
+   (important: true); keep the values in sync with HIDE_ON_SHORT / *_TWO_COLUMNS there. */
+@supports not (container-type: size) {
+  :root {
+    --sidebar-fit-u: calc(max(0px, 100vh - 640px) / 480);
+  }
+  @media (max-height: 639px) {
+    #sidebar-drawer [data-sidebar-photo] { display: none !important; }
+  }
+  @media (max-height: 559px) {
+    #sidebar-drawer [data-sidebar-column] {
+      padding-left: 0.25rem !important;
+      padding-right: 0.25rem !important;
+    }
+    #sidebar-drawer nav {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      align-content: center !important;
+      column-gap: 0.25rem !important;
+      padding-left: 0 !important;
+      padding-right: 0 !important;
+    }
+    #sidebar-drawer nav a {
+      padding: 0.5rem !important;
+      gap: 0.25rem !important;
+    }
+    #sidebar-drawer nav a > svg {
+      width: 1rem !important;
+      height: 1rem !important;
+    }
+    [dir="ltr"] #sidebar-drawer nav a[aria-current="page"] { padding-left: 0.75rem !important; }
+    [dir="ltr"] #sidebar-drawer nav a[aria-current="page"]::before { left: 0.25rem !important; }
+    [dir="rtl"] #sidebar-drawer nav a[aria-current="page"] { padding-right: 0.75rem !important; }
+    [dir="rtl"] #sidebar-drawer nav a[aria-current="page"]::before { right: 0.25rem !important; }
+  }
+}
+
+.light-theme {
+  /* Light Mode - High Contrast Clean Design */
+  --moz-background-transparent: #f3f4f680;
+
+  --heading-color: #111827;
+  --surface-color: #ffffff;
+  /* Hero card surface: translucent white so dark text stays legible over the dark photo */
+  --hero-surface: rgb(255 255 255 / 0.85);
+
+  --color-bg: #ffffff;
+  --color-bg-sidebar: #f9fafb;
+  --color-bg-footer: #f3f4f6;
+  --color-text: #374151;
+
+  --color-border-footer: #d1d5db;
+  --color-main: #111827;
+  --color-main1: #374151;
+  --color-main2: #4b5563; /* T-04: was #6b7280 (gray-500 -> gray-600) */
+
+  --color-primary: #3b82f6;
+  --color-primary2: #6366f1;
+  --color-accent: #22d3ee;
+  --color-success: #10b981;
+  --color-whatsappLabel: #ffffff; /* T-04: was #156b06 (no green passes on the cyan gradient) */
+  --color-sendMessageLabel: #ffffff; /* T-04: was #404bb3 (no indigo passes on the indigo gradient) */
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+
+  --color-secondary2: #9ca3af;
+  --color-border: #d1d5db;
+  --color-border-hover: #9ca3af;
+  --color-border-focus: #3b82f6;
+
+  --color-icon-nor: #374151;
+  --color-harsh-border: #9ca3af;
+  --pattern-fg: color-mix(in oklab, var(--color-harsh-border) 15%, transparent);
+  /* T-04: form field border >= 3:1 against the card (gray-300 -> gray-500) */
+  --color-input-border: #6b7280;
+  /* T-04: scoped darker shades for the uses that fail AA; decorative uses keep --color-primary/--color-accent */
+  --color-primary-text: #1d4ed8; /* blue-700 */
+  --color-primary-fill: #1d4ed8; /* blue-700 */
+  --color-accent-text: #155e75; /* cyan-800 */
+  --color-success-bg: rgb(4 120 87 / 0.2);
+  --color-success-text: #065f46;
+  --color-error-bg: rgb(185 28 28 / 0.2);
+  --color-error-text: #991b1b;
+
+  /* Glass variables (light mode) */
+  --glass-bg: rgba(0, 0, 0, 0.06);
+  --glass-border: rgba(0, 0, 0, 0.08);
+
+  /* Light mode high contrast gradients */
+  /* T-04: was #3b82f6 -> #6366f1; same hues, darker until AA passes (accent: see --gradient-accent-fill) */
+  --gradient-primary: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+  --gradient-secondary: linear-gradient(135deg, #f9fafb 0%, #e5e7eb 100%);
+  --gradient-accent: linear-gradient(135deg, #22d3ee 0%, #0ea5e9 100%);
+  --gradient-accent-fill: linear-gradient(135deg, #0e7490 0%, #0369a1 100%);
+  --gradient-primary-text: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+  --gradient-accent-text: linear-gradient(135deg, #0e7490 0%, #0369a1 100%);
+
+  /* Light mode enhanced shadows for depth */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.2);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.25), 0 2px 4px -2px rgb(0 0 0 / 0.15);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.15);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.4), 0 8px 10px -6px rgb(0 0 0 / 0.2);
+  --shadow-glow: 0 0 25px rgb(59 130 246 / 0.5);
+}
+
+.typed-cursor{
+  color: var(--color-primary2) !important;
+}
+
+.light-theme .light-theme\:opacity-100 {
+  opacity: 1 !important;
+}
+
+.light-theme .light-theme\:opacity-0 {
+  opacity: 0 !important;
+}
+
+html {
+  scroll-behavior: smooth !important;
+  scrollbar-width: thin !important;
+  scrollbar-color: var(--moz-background-transparent) !important;
+}
+
+html,
+body {
+  background-color: var(--color-bg);
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Global selection and focus-visible styles for accessibility */
+::selection {
+  background: var(--color-primary2);
+  color: #ffffff;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+@layer utilities {
+  .unicode-isolate {
+    unicode-bidi: isolate;
+  }
+
+  /* Screen Reader Only */
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .focus\:not-sr-only:focus {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: inherit;
+    margin: inherit;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+  }
+
+  /* High Contrast Mode Support */
+  @media (prefers-contrast: high) {
+    .glass {
+      background: var(--color-bg-sidebar);
+      border: 2px solid var(--color-border);
+    }
+    
+    .text-gradient-primary,
+    .text-gradient-accent {
+      background: none;
+      -webkit-background-clip: unset;
+      -webkit-text-fill-color: unset;
+      background-clip: unset;
+      color: var(--color-primary);
+    }
+  }
+
+  /* Reduced Motion Support */
+  @media (prefers-reduced-motion: reduce) {
+    .animate-fade-in,
+    .animate-slide-up,
+    .animate-scale-in,
+    .hover-lift {
+      animation: none;
+      transition: none;
+    }
+  }
+}
+@layer utilities {
+  .bg-gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .bg-gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+
+  .bg-gradient-accent {
+    background: var(--gradient-accent);
+  }
+
+  /* T-04: accent gradient behind white text (darker stops); decorative uses keep .bg-gradient-accent */
+  .bg-gradient-accent-fill {
+    background: var(--gradient-accent-fill);
+  }
+
+  
+
+  /* Hover Effects */
+  .hover-lift {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-xl);
+  }
+
+  .hover-glow:hover {
+    box-shadow: var(--shadow-glow);
+  }
+
+  /* Custom Shadows */
+  .shadow-custom-sm { box-shadow: var(--shadow-sm); }
+  .shadow-custom-md { box-shadow: var(--shadow-md); }
+  .shadow-custom-lg { box-shadow: var(--shadow-lg); }
+  .shadow-custom-xl { box-shadow: var(--shadow-xl); }
+  .shadow-glow { box-shadow: var(--shadow-glow); }
+
+  /* Smooth Animations */
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.6s ease-out;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.4s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes slideUp {
+    from { 
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to { 
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scaleIn {
+    from { 
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to { 
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  /* Gradient Text */
+  .text-gradient-primary {
+    background: var(--gradient-primary-text);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-accent {
+    background: var(--gradient-accent-text);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+/* Unify glass styles via variables (overrides earlier definitions) */
+@layer utilities {
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px) saturate(180%);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-md);
+  }
+
+  /* T-04: light-mode form fields keep the glass fill but get a visible border (>= 3:1 vs the card).
+     :not(:focus) leaves the focus border (focus:border-[color:var(--color-primary)]) in charge. */
+  .light-theme input.glass:not(:focus),
+  .light-theme textarea.glass:not(:focus) {
+    border-color: var(--color-input-border);
+  }
+}
+
+/* Language-specific font stacks */
+/* lib/fonts.js defines one family per Cairo subset (latin, arabic); stack them. */
+html {
+  --font-cairo: var(--font-cairo-latin), var(--font-cairo-arabic);
+}
+html[dir="ltr"] body {
+  font-family: var(--font-inter), "Inter", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+html[dir="rtl"] body {
+  font-family: var(--font-cairo), "Cairo", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans Arabic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+/* Sidebar isolated dark scheme regardless of page theme */
+.sidebar-dark-scope {
+  --heading-color: #ffffff;
+  --surface-color: #1e293b;
+  --color-bg: #0f172a;
+  --color-bg-sidebar: #1e293b;
+  --color-bg-footer: #111827;
+  --color-text: #f1f5f9;
+  --color-border-footer: #374151;
+  --color-main: #ffffff;
+  --color-main1: #f1f5f9;
+  --color-main2: #d1d5db;
+  --color-primary: #3b82f6;
+  --color-primary2: #6366f1;
+  --color-accent: #06b6d4;
+  --color-secondary2: #d1d5db;
+  --color-border: #374151;
+  --color-border-hover: #4b5563;
+  --color-border-focus: #3b82f6;
+  --color-icon-nor: #f1f5f9;
+  --color-harsh-border: #4b5563;
+  --glass-bg: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.18);
+  --gradient-primary: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+  --gradient-accent: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+  --gradient-accent-fill: linear-gradient(135deg, #0e7490 0%, #155e75 100%);
+  --color-primary-text: #60a5fa;
+  --color-primary-fill: #2563eb;
+  --color-accent-text: #06b6d4;
+  --gradient-primary-text: linear-gradient(135deg, #60a5fa 0%, #818cf8 100%);
+  --gradient-accent-text: linear-gradient(135deg, #22d3ee 0%, #06b6d4 100%);
+}
+.underline-arabic {
+  text-decoration-skip-ink: none;
+}

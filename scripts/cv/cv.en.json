@@ -1,0 +1,500 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "file": "Eng-Mohammad-Alamury-CV-EN.pdf",
+  "title": "Eng. Mohammad Alamury — CV",
+  "name": "Eng. Mohammad Alamury",
+  "headline": {
+    "src": [
+      "ID-2"
+    ],
+    "text": "Senior Frontend Engineer · Frontend Team Lead · Technical Leadership"
+  },
+  "contact": {
+    "location": "Damascus, Syria",
+    "phone": "+963 956 770 308",
+    "email": "mohammadalmwry@gmail.com",
+    "linkedinLabel": "LinkedIn",
+    "linkedin": "https://www.linkedin.com/in/mohammad-amwry-2b65a0261",
+    "portfolioLabel": "Portfolio",
+    "portfolio": "https://mohammad-al-amwry-portfolio.vercel.app/"
+  },
+  "labels": {
+    "summary": "Profile",
+    "competencies": "Core competencies",
+    "experience": "Experience",
+    "contributions": "Selected engineering contributions",
+    "contributionsNote": "Full case studies on the portfolio",
+    "skills": "Technical skills in detail",
+    "education": "Education",
+    "role": "Role",
+    "scale": "Scale",
+    "stack": "Stack",
+    "credit": "Credit",
+    "coreStack": "Core stack",
+    "languages": "Languages",
+    "references": "Professional References"
+  },
+  "summary": {
+    "src": [
+      "ID-2",
+      "ID-3",
+      "ID-5",
+      "ID-4",
+      "AB-5",
+      "PE-1",
+      "LD-4.1",
+      "LD-4.2",
+      "LD-1.4",
+      "CA-1"
+    ],
+    "text": "Senior software engineer specialised in frontend engineering and technical leadership, building web applications professionally since 2020 with React and TypeScript. At unifi Solutions I led the frontend team of a large multi-application IoT platform, acted as the technical owner of the shared components its applications are built on, and was one of its most active contributors. I combine hands-on engineering with technical leadership: planning and reviewing a team's work, mentoring developers, investigating complex problems across the frontend–backend boundary, and changing shared code only after understanding its impact."
+  },
+  "competencies": [
+    {
+      "src": [
+        "LD-1.1",
+        "LD-1.4",
+        "LD-5.2",
+        "PE-1",
+        "LD-2.3"
+      ],
+      "text": "Technical leadership, mentoring & guiding developers"
+    },
+    {
+      "src": [
+        "LD-2.1",
+        "LD-2.2"
+      ],
+      "text": "Code review & quality ownership"
+    },
+    {
+      "src": [
+        "PE-1",
+        "SK-7"
+      ],
+      "text": "Shared component architecture & API design"
+    },
+    {
+      "src": [
+        "SK-3"
+      ],
+      "text": "REST & WebSocket integration"
+    },
+    {
+      "src": [
+        "LD-4.2",
+        "SK-7"
+      ],
+      "text": "API contract verification"
+    },
+    {
+      "src": [
+        "SK-7",
+        "EA-4"
+      ],
+      "text": "Root-cause, impact & risk analysis"
+    },
+    {
+      "src": [
+        "LD-1.3",
+        "CA-1.2"
+      ],
+      "text": "Delivery with Product, Backend & QA"
+    },
+    {
+      "src": [
+        "AI-3.1",
+        "AI-7.1"
+      ],
+      "text": "AI-assisted engineering, human-reviewed"
+    }
+  ],
+  "experience": [
+    {
+      "company": "unifi Solutions",
+      "place": "Canada (remote)",
+      "dates": "June 2023 – 15 November 2026",
+      "roles": {
+        "src": [
+          "ID-3"
+        ],
+        "text": "Frontend Team Lead (since 2025) · Senior Frontend Engineer · System Software Engineer"
+      },
+      "bullets": [
+        {
+          "src": [
+            "LD-1.1",
+            "LD-1.3"
+          ],
+          "text": "Led the frontend team day to day: set priorities and the daily plan, assigned tasks, tracked progress and cleared blockers; planned deliveries to QA together with the Product Owner and the Backend team."
+        },
+        {
+          "src": [
+            "LD-2.2",
+            "LD-2.3",
+            "LD-1.4"
+          ],
+          "text": "Reviewed and tested every frontend change before it moved on: approved and merged it with test scenarios for QA, or returned it with clear technical review comments; mentored the team's developers and stepped in to fix issues a team member could not resolve."
+        },
+        {
+          "src": [
+            "PE-1",
+            "PE-2"
+          ],
+          "text": "Technical owner of the platform's shared component library and author of most of its current code. Changes passed through my impact assessment across every dependent application; I implemented them myself or guided the developer who did."
+        },
+        {
+          "src": [
+            "LD-4.2",
+            "LD-4.3",
+            "LD-4.4"
+          ],
+          "text": "Worked from a whole-system perspective: verified API behaviour and contracts directly before deciding where a fix belonged, and documented backend issues for the backend team with reproduction steps, expected results and the change required."
+        },
+        {
+          "src": [
+            "PR-1.1",
+            "PR-1.2",
+            "PR-1.4"
+          ],
+          "text": "Led a platform-wide input-normalisation initiative across about ten applications and 93 cases — inventory, probing the backend's real behaviour, per-case decisions and tested, documented batches; 84 of 93 cases delivered according to the last project records."
+        },
+        {
+          "src": [
+            "PR-5.1",
+            "PR-5.2"
+          ],
+          "text": "Resolved cross-cutting platform issues — session refresh, request namespaces, permission-based UI, shared form validation — where a careless change would affect dozens of screens."
+        },
+        {
+          "src": [
+            "CA-1.5",
+            "PR-3.1",
+            "PR-3.2",
+            "PR-4.1"
+          ],
+          "text": "Built features across fleet management (dispatch jobs, routes, real-time tracking), building management, environmental monitoring, dashboards and reports, asset and device management, and tenant administration."
+        },
+        {
+          "src": [
+            "AI-3.1",
+            "AI-7.1"
+          ],
+          "text": "Used AI coding agents inside a defined engineering process — analysis, design, impact and risk analysis, test plan, implementation and review — while keeping the technical decisions, the review and the final approval."
+        }
+      ]
+    },
+    {
+      "company": "Freelance",
+      "place": "",
+      "dates": "Until June 2023",
+      "roles": {
+        "src": [
+          "CA-2"
+        ],
+        "text": "Frontend Developer"
+      },
+      "bullets": [
+        {
+          "src": [
+            "CA-2.1"
+          ],
+          "text": "Frontend projects for different clients, alongside my role at eSyncross."
+        }
+      ]
+    },
+    {
+      "company": "eSyncross",
+      "place": "United Arab Emirates (remote)",
+      "dates": "March 2021 – April 2023",
+      "roles": {
+        "src": [
+          "CA-3"
+        ],
+        "text": "Mid-Level Frontend Developer"
+      },
+      "bullets": [
+        {
+          "src": [
+            "CA-3.1"
+          ],
+          "text": "Built, developed and maintained frontend features for the company's web applications in a fully remote team."
+        }
+      ]
+    },
+    {
+      "company": "Ramaz",
+      "place": "Turkey (remote)",
+      "dates": "2020 – early 2021",
+      "roles": {
+        "src": [
+          "CA-4"
+        ],
+        "text": "Frontend Developer Intern, then Junior Frontend Developer"
+      },
+      "bullets": [
+        {
+          "src": [
+            "CA-4.1"
+          ],
+          "text": "Two months as an intern, then nine months as a junior frontend developer, while completing my degree."
+        }
+      ]
+    }
+  ],
+  "contributions": [
+    {
+      "name": "Base Map",
+      "what": {
+        "src": [
+          "CS-1"
+        ],
+        "text": "Shared React map and fleet-tracking component"
+      },
+      "role": {
+        "src": [
+          "CS-1.F1",
+          "CS-1.F2"
+        ],
+        "text": "Designer, main author and owner · 2025 – November 2026"
+      },
+      "bullets": [
+        {
+          "src": [
+            "CS-1.5",
+            "CS-1.6",
+            "CS-1.7",
+            "CS-1.9"
+          ],
+          "text": "Built on the Google Maps JavaScript API: status-coloured markers with pie-chart clusters, real-time positions over WebSockets applied directly to the map objects instead of re-rendering React, distance-based trip playback with interpolation, and geofence drawing tools."
+        },
+        {
+          "src": [
+            "CS-1.F3",
+            "CS-1.13",
+            "CS-1.3"
+          ],
+          "text": "Every capability is opt-in through 38 configuration options and a 17-method programmatic interface; about 50 screens across seven applications render it."
+        },
+        {
+          "src": [
+            "CS-1.17"
+          ],
+          "text": "When Google retired the Maps Drawing library, rebuilt circle and polygon drawing behind the same interface, so no consuming screen had to change."
+        }
+      ],
+      "credit": {
+        "src": [
+          "CS-1.C"
+        ],
+        "text": "Colleagues contributed the playback charts panel and polygon corner editing."
+      }
+    },
+    {
+      "name": "Base Table",
+      "what": {
+        "src": [
+          "CS-2"
+        ],
+        "text": "Shared data table behind the platform's list pages"
+      },
+      "role": {
+        "src": [
+          "CS-2.F1",
+          "CS-2.F2",
+          "CA-1"
+        ],
+        "text": "Main developer and technical owner, late 2024 – November 2026 · about two-thirds of the current code"
+      },
+      "bullets": [
+        {
+          "src": [
+            "CS-2.0",
+            "CS-2.4",
+            "CS-2.5",
+            "CS-2.6",
+            "CS-2.7",
+            "CS-2.8"
+          ],
+          "text": "Developed an early version into a server-driven, cache-backed list layer: server-side sorting, persistent filters (URL or local storage), display and edit modes with five cell editors, a rebuilt card view and bulk actions."
+        },
+        {
+          "src": [
+            "CS-2.3"
+          ],
+          "text": "Moved the table and the shared InfiniteScroll component onto the TanStack React Query cache as the single source of truth for list data."
+        },
+        {
+          "src": [
+            "CS-2.F3",
+            "CS-2.2"
+          ],
+          "text": "Imported by 155 files across 11 applications; new capabilities are opt-in and backward-compatible, and each change is mapped against its consumers first."
+        }
+      ],
+      "credit": {
+        "src": [
+          "CS-2.C",
+          "CS-2.8"
+        ],
+        "text": "The early version — row-action presets, skeleton loading, the original grid view and the first InfiniteScroll — came from colleagues; the floating bulk-action bar was built with a teammate."
+      }
+    },
+    {
+      "name": "Graphic Builder",
+      "what": {
+        "src": [
+          "CS-3"
+        ],
+        "text": "3D builder for HVAC systems, linked to device readings"
+      },
+      "role": {
+        "src": [
+          "CS-3.F1",
+          "CS-3.F2"
+        ],
+        "text": "Developer of the feature from prototype to delivery · February – May 2026"
+      },
+      "bullets": [
+        {
+          "src": [
+            "CS-3.2",
+            "CS-3.3",
+            "CS-3.4"
+          ],
+          "text": "Developed the feature from the Product Owner's prototype: hand-built three.js geometry for new Cross and Y-junction duct pieces, and fixes to how duct pieces connect and how components are positioned inside them."
+        },
+        {
+          "src": [
+            "CS-3.5",
+            "CS-3.6"
+          ],
+          "text": "Linked each component to a real device endpoint, so readings drive sensor colours and fan states; moved project storage to the platform's backend; one scene serves as an editor and a read-only view in two applications."
+        },
+        {
+          "src": [
+            "CS-3.10"
+          ],
+          "text": "Delivered in 2026 to the client's dedicated deployment."
+        }
+      ],
+      "credit": {
+        "src": [
+          "CS-3.C"
+        ],
+        "text": "The initial prototype — the first duct pieces and component models, the first editor and viewer, and project export and import — was created by the Product Owner."
+      }
+    }
+  ],
+  "skills": [
+    {
+      "label": "Core",
+      "src": [
+        "SK-1",
+        "SK-11"
+      ],
+      "text": "TypeScript, JavaScript, React, Next.js, HTML, CSS, Tailwind CSS"
+    },
+    {
+      "label": "State & data",
+      "src": [
+        "SK-2",
+        "SK-3"
+      ],
+      "text": "TanStack React Query, Zustand, REST APIs, Axios, WebSockets, Socket.IO, Formik, Yup"
+    },
+    {
+      "label": "UI & visualisation",
+      "src": [
+        "SK-2",
+        "SK-4",
+        "SK-10"
+      ],
+      "text": "Material UI, MUI X Data Grid Pro, Google Maps JavaScript API, MarkerClusterer, Highcharts, react-grid-layout"
+    },
+    {
+      "label": "3D",
+      "src": [
+        "SK-9"
+      ],
+      "text": "three.js, React Three Fiber, drei, custom BufferGeometry, WebGL"
+    },
+    {
+      "label": "Architecture",
+      "src": [
+        "SK-3",
+        "SK-5",
+        "SK-7",
+        "SK-11"
+      ],
+      "text": "Multi-tenant architecture, white-label routing, role- and permission-based UI, shared component API design, internationalisation with RTL"
+    },
+    {
+      "label": "Tooling & quality",
+      "src": [
+        "SK-6"
+      ],
+      "text": "Git, Vite, Vitest, Playwright, ESLint, Prettier, Sentry"
+    },
+    {
+      "label": "Practices",
+      "src": [
+        "SK-7"
+      ],
+      "text": "Code review, impact and risk analysis, root-cause analysis, regression testing, API contract verification, technical documentation, AI-assisted development workflows"
+    }
+  ],
+  "education": {
+    "src": [
+      "CA-5.1"
+    ],
+    "text": "Bachelor's Degree in Software Engineering — Faculty of Information Technology and Engineering, 2021"
+  },
+  "coreStack": {
+    "src": [
+      "SK-1",
+      "SK-2",
+      "SK-3",
+      "SK-4",
+      "SK-9",
+      "SK-10",
+      "SK-11"
+    ],
+    "text": "React · TypeScript · JavaScript · Next.js · TanStack React Query · REST APIs & WebSockets · MUI X Data Grid Pro · Google Maps JavaScript API · three.js & React Three Fiber"
+  },
+  "languages": [
+    {
+      "src": [
+        "CA-6.1"
+      ],
+      "text": "Arabic — native (mother tongue)"
+    },
+    {
+      "src": [
+        "CA-6.2"
+      ],
+      "text": "English — excellent"
+    }
+  ],
+  "references": [
+    {
+      "src": [
+        "RF-1"
+      ],
+      "name": "Yazan Al-Rifae",
+      "title": "Product Owner",
+      "company": "unifi Solutions",
+      "relationship": "My former direct manager at unifi Solutions."
+    },
+    {
+      "src": [
+        "RF-2"
+      ],
+      "name": "Bashar Taha",
+      "title": "Company Director",
+      "company": "eSyncross",
+      "relationship": "My former manager at eSyncross, who now serves as the company's director."
+    }
+  ]
+}

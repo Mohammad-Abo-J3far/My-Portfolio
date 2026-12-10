@@ -1,0 +1,1679 @@
+{
+  "Sidebar": {
+    "profilePhotoAlt": "Eng Mohammad Alamury",
+    "name": "Eng Mohammad Alamury",
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "platform": "Platform",
+    "projects": "Projects",
+    "leadership": "Leadership",
+    "approach": "Approach",
+    "ai": "AI Engineering",
+    "skills": "Skills",
+    "strengths": "Strengths",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "name": {
+      "id": "ID-1",
+      "text": "Eng Mohammad Alamury"
+    },
+    "title": {
+      "id": "ID-2",
+      "text": "Frontend Team Lead | Senior Frontend Engineer | Technical Leadership",
+      "list": [
+        "Frontend Team Lead",
+        "Senior Frontend Engineer",
+        "Technical Leadership"
+      ]
+    },
+    "discipline": {
+      "id": "ID-5",
+      "text": "Software engineer specialised in frontend engineering — React and TypeScript — building web applications professionally since 2020."
+    },
+    "headline": {
+      "id": "ID-4",
+      "text": "I led a frontend team on a large multi-application IoT platform, owned the shared components its applications are built on, and was one of its most active contributors. I change code only after I understand its impact — and I use AI inside a process I control."
+    },
+    "connect": "Let’s connect",
+    "about": "About",
+    "metaTitle": {
+      "id": "ID-0.M1",
+      "text": "Senior Frontend Engineer & Team Lead"
+    },
+    "metaDescription": {
+      "id": "ID-0.M2",
+      "text": "I led a frontend team on a large multi-application IoT platform and owned its shared components. React and TypeScript, professionally since 2020."
+    }
+  },
+  "Contact": {
+    "contact": "Contact",
+    "intro": {
+      "id": "ID-6",
+      "text": "Roles that combine engineering expertise with technical leadership — Frontend Team Lead, Senior Frontend Engineer / Senior Frontend Developer, Technical Lead and System Engineer."
+    },
+    "goal": {
+      "id": "SU-4",
+      "text": "In these roles I want to help guide teams, improve the quality of systems, take part in engineering decisions, and build reliable software products that can keep evolving."
+    },
+    "references": {
+      "id": "SU-5",
+      "text": "Professional references are available upon request."
+    },
+    "let_connect": "Let’s connect",
+    "metaDescription": {
+      "id": "ID-6.M2",
+      "text": "Get in touch about Frontend Team Lead, Senior Frontend Engineer, Technical Lead or System Engineer roles that combine engineering with leadership."
+    }
+  },
+  "About": {
+    "title": "About me",
+    "paragraphs": [
+      {
+        "id": "AB-1",
+        "text": "I am a software engineer specialised in frontend engineering. I have been building web applications professionally since 2020, mainly with React and TypeScript, and I have experience building and evolving complex, multi-module web applications."
+      },
+      {
+        "id": "AB-2",
+        "text": "Until November 2026 I led the frontend team at unifi Solutions, on a large multi-application platform for the Internet of Things (IoT) and for asset monitoring and management."
+      },
+      {
+        "id": "AB-4",
+        "text": "My primary focus is building and evolving maintainable, scalable frontend applications, with particular attention to complex problem-solving, code quality, system stability, and integrating AI-powered tools throughout the software development lifecycle."
+      },
+      {
+        "id": "AB-5",
+        "text": "At unifi Solutions I combined technical responsibility, leadership and hands-on contribution every day. I led the team's work — planning it, assigning tasks, and reviewing and approving what we shipped — while remaining one of the platform's most active contributors and continuing to solve its technical problems."
+      }
+    ]
+  },
+  "Leadership": {
+    "title": "Technical leadership and team management",
+    "intro": {
+      "id": "LD-0",
+      "text": "I do not approach software tasks as a workflow that starts with a problem description and ends once the code has been modified. I take responsibility for understanding the problem, defining the implementation approach, managing execution and verifying the final outcome."
+    },
+    "groups": [
+      {
+        "id": "LD-1",
+        "title": "Leading the frontend team",
+        "items": [
+          {
+            "id": "LD-1.1",
+            "text": "I was responsible for the frontend team's day-to-day work. Each morning I set the priorities and the daily plan, assigned tasks, reviewed progress, and identified blockers and next steps."
+          },
+          {
+            "id": "LD-1.2",
+            "text": "I made sure tasks were technically clear and that dependencies between teams were known before they turned into blockers that affect execution or delivery."
+          },
+          {
+            "id": "LD-1.3",
+            "text": "I planned and scheduled deliveries to QA, and coordinated with the Product Owner and the Backend team so that requirements were clear and dependencies were resolved in time."
+          },
+          {
+            "id": "LD-1.4",
+            "text": "I mentored the team's developers and guided them through technical decisions and code review, supporting their technical growth."
+          }
+        ]
+      },
+      {
+        "id": "LD-2",
+        "title": "Code review and quality ownership",
+        "items": [
+          {
+            "id": "LD-2.1",
+            "text": "I treat code review as a core engineering responsibility, not a formality for approving changes."
+          },
+          {
+            "id": "LD-2.2",
+            "text": "I reviewed the team's frontend changes and tested each implementation myself before it moved on. If it met our standards, I approved and merged it and handed it to QA together with the test scenarios they needed. If it did not meet the requirements, or problems appeared in it, I returned it with clear technical review comments that helped correct the problem."
+          },
+          {
+            "id": "LD-2.3",
+            "text": "When a team member could not resolve an issue, I stepped in and fixed it myself when needed, so the problem did not travel to later stages."
+          },
+          {
+            "id": "LD-2.4",
+            "text": "In practice this made me directly accountable for the technical quality of the team's work before it reached QA: quality of what left the frontend team was a direct responsibility, not something deferred to the testing stage alone."
+          }
+        ]
+      },
+      {
+        "id": "LD-3",
+        "title": "Supporting QA with technical context",
+        "items": [
+          {
+            "id": "LD-3.1",
+            "text": "I worked closely with QA, and QA regularly consulted me before raising significant tickets, frontend or backend."
+          },
+          {
+            "id": "LD-3.2",
+            "text": "I do not stop at the visible symptoms: I explain the underlying problem, identify the affected areas and help define the requirements, so that tickets describe the real issue."
+          },
+          {
+            "id": "LD-3.3",
+            "text": "This improves ticket quality, reduces confusion during implementation and makes solutions easier to verify."
+          }
+        ]
+      },
+      {
+        "id": "LD-4",
+        "title": "Working across team boundaries",
+        "items": [
+          {
+            "id": "LD-4.1",
+            "text": "Much of my work at unifi Solutions sat where the frontend meets the backend services."
+          },
+          {
+            "id": "LD-4.2",
+            "text": "Before deciding where a fix belongs, I establish how the API and its related services actually behave — often by testing the API contract directly — instead of assuming the fault is in the frontend or the backend."
+          },
+          {
+            "id": "LD-4.3",
+            "text": "When the problem is on the backend side, I document it precisely for the responsible team: the current behaviour, how to reproduce it, the expected result and the change that would resolve it."
+          },
+          {
+            "id": "LD-4.4",
+            "text": "This lets me handle problems from a whole-system perspective, even when they go beyond the area I work in directly."
+          }
+        ]
+      },
+      {
+        "id": "LD-5",
+        "title": "Delegation, decisions and priorities",
+        "items": [
+          {
+            "id": "LD-5.1",
+            "text": "Delegation should never mean giving up engineering responsibility for the outcome."
+          },
+          {
+            "id": "LD-5.2",
+            "text": "When delegating technical work I request alternative implementation strategies when appropriate, evaluate the trade-offs of each option, review recommendations before approving implementation, retain ownership of important engineering decisions, and make sure delegated work stays aligned with the project's technical requirements and quality standards."
+          },
+          {
+            "id": "LD-6.1",
+            "text": "I do not treat all technical issues as equally important; I decide deliberately what should be addressed and when."
+          },
+          {
+            "id": "LD-6.2",
+            "text": "The questions I ask:",
+            "list": [
+              "What needs to be fixed immediately?",
+              "What can be postponed?",
+              "Which decisions must be made before implementation begins?",
+              "Which issues do not justify additional changes?",
+              "What should stay outside the scope of the current task?"
+            ]
+          },
+          {
+            "id": "LD-6.3",
+            "text": "This keeps the work focused, avoids unnecessary work and puts engineering effort where it matters."
+          }
+        ]
+      },
+      {
+        "id": "LD-7",
+        "title": "Progress tracking across parallel workstreams",
+        "items": [
+          {
+            "id": "LD-7.1",
+            "text": "I expect every implementation report — mine or anyone else's — to state clearly what is done, what is verified, what is still an assumption, and what remains."
+          },
+          {
+            "id": "LD-7.2",
+            "text": "I regularly ask:",
+            "list": [
+              "What has been completed?",
+              "What remains unfinished?",
+              "What has actually been tested and verified?",
+              "Which findings are still assumptions rather than confirmed facts?",
+              "Which files and components were modified?",
+              "Were any new issues or side effects introduced?",
+              "Are there uncommitted, unstaged or untested changes?"
+            ]
+          },
+          {
+            "id": "LD-8.1",
+            "text": "I often run several tasks, streams of work or development branches in parallel. I keep each one's context, decisions, requirements and branches separate, with its own clear scope and status, so nothing is mixed between workstreams — especially across multiple products, applications or modules."
+          },
+          {
+            "id": "LD-8.2",
+            "text": "I keep organised documentation and implementation context and track progress per workstream, so each one can continue without losing technical decisions or earlier findings."
+          }
+        ]
+      }
+    ],
+    "competencies": {
+      "id": "LD-9",
+      "title": "Technical management and leadership competencies",
+      "list": [
+        "Technical Task Management",
+        "Technical Delegation",
+        "Engineering Decision-Making",
+        "Scope Management",
+        "Progress Tracking",
+        "Quality Ownership",
+        "Team Leadership",
+        "Technical Ownership"
+      ]
+    }
+  },
+  "Skills": {
+    "title": "Technical skills",
+    "groups": [
+      {
+        "id": "SK-1",
+        "title": "Core",
+        "list": [
+          "React",
+          "TypeScript",
+          "JavaScript",
+          "HTML",
+          "CSS"
+        ]
+      },
+      {
+        "id": "SK-2",
+        "title": "UI & state management",
+        "list": [
+          "Material UI",
+          "TanStack React Query",
+          "Zustand",
+          "Formik",
+          "Yup",
+          "framer-motion"
+        ]
+      },
+      {
+        "id": "SK-3",
+        "title": "Data & integration",
+        "list": [
+          "REST APIs",
+          "Axios and interceptors",
+          "multipart / FormData",
+          "WebSockets",
+          "Socket.IO",
+          "multi-tenant architecture",
+          "namespace-aware requests"
+        ]
+      },
+      {
+        "id": "SK-4",
+        "title": "Maps, charts & dashboards",
+        "list": [
+          "Google Maps JavaScript API (geometry, places, geocoding)",
+          "@react-google-maps/api",
+          "MarkerClusterer",
+          "encoded polylines",
+          "Highcharts",
+          "react-grid-layout"
+        ]
+      },
+      {
+        "id": "SK-9",
+        "title": "3D & graphics",
+        "list": [
+          "three.js",
+          "React Three Fiber",
+          "drei",
+          "custom BufferGeometry",
+          "WebGL"
+        ]
+      },
+      {
+        "id": "SK-10",
+        "title": "Data grids",
+        "list": [
+          "MUI X Data Grid Pro",
+          "server-side pagination and sorting",
+          "virtualization",
+          "row editing",
+          "detail panels"
+        ]
+      },
+      {
+        "id": "SK-5",
+        "title": "Routing & application structure",
+        "list": [
+          "React Router",
+          "white-label routing",
+          "role-based UI",
+          "permission-based UI"
+        ]
+      },
+      {
+        "id": "SK-11",
+        "title": "Web & content",
+        "list": [
+          "Next.js",
+          "Tailwind CSS",
+          "internationalization with right-to-left (Arabic) layouts",
+          "SEO and structured data"
+        ]
+      },
+      {
+        "id": "SK-6",
+        "title": "Tooling & quality",
+        "list": [
+          "Vite",
+          "Vitest",
+          "Playwright",
+          "ESLint",
+          "Prettier",
+          "Sentry",
+          "patch-package",
+          "Git"
+        ]
+      },
+      {
+        "id": "SK-7",
+        "title": "Engineering practices",
+        "list": [
+          "code review",
+          "impact analysis",
+          "risk analysis",
+          "root-cause analysis",
+          "regression testing",
+          "API contract verification",
+          "technical documentation",
+          "AI-assisted development workflows",
+          "shared component API design",
+          "component library ownership"
+        ]
+      }
+    ],
+    "domains": {
+      "id": "SK-8",
+      "title": "Domains and systems I have worked on",
+      "intro": "Through my work on the platform I have gained experience developing applications across several technical and operational domains:",
+      "items": [
+        {
+          "id": "SK-8.1",
+          "title": "IoT & asset monitoring",
+          "text": "Internet-of-Things applications and monitoring of assets and devices."
+        },
+        {
+          "id": "SK-8.2",
+          "title": "Fleet management & dispatch",
+          "text": "fleets and vehicles, jobs, routes and real-time tracking."
+        },
+        {
+          "id": "SK-8.3",
+          "title": "Building management systems (IBMS)",
+          "text": "building management and monitoring of building data and device readings."
+        },
+        {
+          "id": "SK-8.4",
+          "title": "Environmental monitoring",
+          "text": "environmental monitoring systems and their alerts."
+        },
+        {
+          "id": "SK-8.5",
+          "title": "Dashboards & reports",
+          "text": "dashboards, reports, templates and configurable interfaces."
+        },
+        {
+          "id": "SK-8.6",
+          "title": "Asset & device management",
+          "text": "assets, devices and their organisational hierarchies."
+        },
+        {
+          "id": "SK-8.7",
+          "title": "Tenant administration",
+          "text": "tenants, users, permissions and multi-tenant environments."
+        }
+      ]
+    }
+  },
+  "Approach": {
+    "title": "Engineering approach",
+    "groups": [
+      {
+        "id": "EA-1",
+        "title": "I understand before I change",
+        "items": [
+          {
+            "id": "EA-1.1",
+            "text": "I start every task by inspecting the existing implementation and understanding how it works, tracing the data flow and its dependencies end to end."
+          },
+          {
+            "id": "EA-1.2",
+            "text": "I do not assume a component, hook, service or API behaves a certain way just because its name or usage suggests it; I check its actual behaviour. I keep what I have confirmed separate from assumptions and from questions that still need answers, and I resolve the open questions before committing to a design."
+          },
+          {
+            "id": "EA-1.3",
+            "text": "My question is rarely only \"how do I fix this?\" I ask:",
+            "list": [
+              "Why did the problem occur?",
+              "Where is the real root cause?",
+              "Is the issue isolated to a specific page or feature?",
+              "Which components and services depend on the current behaviour?",
+              "What could my change affect in the rest of the system, including other application modules?",
+              "How will I know it is actually solved?",
+              "How do I confirm that no side effects appeared?"
+            ]
+          },
+          {
+            "id": "EA-1.4",
+            "text": "Understanding the problem before implementing the solution saves much of the time and risk that come from treating symptoms instead of causes."
+          }
+        ]
+      },
+      {
+        "id": "EA-4",
+        "title": "I manage the impact of change and its risk",
+        "items": [
+          {
+            "id": "EA-4.1",
+            "text": "I pay particular attention to changes that touch shared components, hooks, services, types or reusable functions consumed across several parts of an application."
+          },
+          {
+            "id": "EA-4.2",
+            "text": "Before changing anything shared, I map every place that uses it and every flow that could be affected, and I list the realistic regressions before I write a plan."
+          },
+          {
+            "id": "EA-4.3",
+            "text": "I strongly prefer avoiding broad or unnecessary changes, particularly when working with existing systems and shared components. When an issue involves a shared component, I first explore whether it can be solved without modifying dependent components or introducing unrelated changes — a risk-aware engineering mindset: implementing changes while proactively evaluating risks, dependencies and unintended side effects."
+          },
+          {
+            "id": "EA-4.4",
+            "text": "When a fix in shared code is the right answer, I approve it with clear boundaries: which consumers must not change and which behaviours must stay exactly as before, so a limited fix does not become an unintended change in other applications."
+          },
+          {
+            "id": "EA-4.5",
+            "text": "Throughout, I weigh correctness of the code against the user's experience, the stability of the system and its future maintainability."
+          },
+          {
+            "id": "EA-4.6",
+            "text": "My objective is the smallest effective change that correctly solves the problem while preserving existing system behaviour."
+          },
+          {
+            "id": "EA-5.1",
+            "text": "My principles:",
+            "list": [
+              "always prefer the smallest consistent change",
+              "reuse established implementation patterns instead of adding abstractions or layers without a clear technical justification",
+              "identify all usages and dependencies before modifying a component or function",
+              "keep one single source of truth for shared data, logic and constants",
+              "centralise common processing logic instead of duplicating it",
+              "minimise the scope of changes to reduce side effects",
+              "keep business logic in small pure functions separate from the UI where appropriate"
+            ]
+          },
+          {
+            "id": "EA-5.2",
+            "text": "The goal is consistency, less unnecessary complexity, and solutions that remain maintainable as the application evolves."
+          }
+        ]
+      },
+      {
+        "id": "EA-6",
+        "title": "I decide deliberately — and pragmatically",
+        "items": [
+          {
+            "id": "EA-6.1",
+            "text": "I like to see the real technical options, with their advantages and drawbacks, before I choose."
+          },
+          {
+            "id": "EA-6.2",
+            "text": "The most complex or widest solution is not necessarily the best. I often narrow the scope: this part now, that part later, this module excluded — when that keeps the system stable."
+          },
+          {
+            "id": "EA-6.3",
+            "text": "I keep mechanisms that work correctly and will not replace them unless there is a proven technical reason to."
+          },
+          {
+            "id": "EA-6.4",
+            "text": "Conversely, when I find a gap that would let a requirement be bypassed or lead to incorrect behaviour, I prefer to close it now rather than leave it just because it did not appear in the original case of the problem."
+          }
+        ]
+      },
+      {
+        "id": "EA-7",
+        "title": "I verify — and do not stop at green tests",
+        "items": [
+          {
+            "id": "EA-7.1",
+            "text": "Testing and verification are part of understanding the problem, evaluating solutions and making engineering decisions — not a formal step after the code is written. They run through the whole development process, to make sure implementations behave as expected, existing functionality stays intact and regressions are found before a change is considered complete."
+          },
+          {
+            "id": "EA-7.2",
+            "text": "I expect every new test to be checked, where applicable, against a deliberately broken version of the code, so I know it can actually fail."
+          },
+          {
+            "id": "EA-7.3",
+            "text": "I verify behaviour directly in the browser, and treat the Create and Edit flows as separate paths that must each be verified."
+          },
+          {
+            "id": "EA-7.4",
+            "text": "I never treat passing tests alone as proof that nothing regressed; I weigh test results together with hands-on verification of the application and an understanding of the change's impact on other components."
+          }
+        ]
+      },
+      {
+        "id": "EA-8",
+        "title": "I break large work into traceable steps — and keep it documented",
+        "items": [
+          {
+            "id": "EA-8.1",
+            "text": "I do not start a large initiative by making changes at random, or by trying to address all implementation paths at once. My process:",
+            "list": [
+              "identify and document every relevant case and every affected location",
+              "classify the cases by application and module",
+              "investigate the backend behaviour and implementation details of each case",
+              "decide the right implementation approach for each one",
+              "deliver changes incrementally in small batches, each one implemented, tested and documented before moving to the next",
+              "test and verify each batch",
+              "document findings, decisions and progress",
+              "preserve the project context so the work can be resumed efficiently when necessary"
+            ],
+            "ordered": true
+          },
+          {
+            "id": "EA-8.2",
+            "text": "I keep written records of decisions, findings and progress, so the work can pause for something urgent and resume later without losing context or re-investigating from the start — and so that someone else could pick it up."
+          },
+          {
+            "id": "EA-9.1",
+            "text": "For me, good documentation is not just a record of what happened; it is how work stays continuous and how knowledge passes between people and teams."
+          }
+        ]
+      }
+    ]
+  },
+  "AI": {
+    "title": "AI-assisted engineering",
+    "groups": [
+      {
+        "id": "AI-1",
+        "title": "How I see AI in software engineering",
+        "items": [
+          {
+            "id": "AI-1.1",
+            "text": "I follow closely where software engineering is heading with AI, and I see AI as an important part of its future. The real value is not in using the tools or generating more code, but in integrating them into an organised engineering process while keeping the quality of decisions and results."
+          },
+          {
+            "id": "AI-1.2",
+            "text": "There is a difference between someone who simply uses AI tools and an engineer who integrates them effectively into a professional development workflow. The difference is not determined by how many questions someone asks an AI tool, but by how effectively they incorporate it into the software development lifecycle. For my part, what I care about is not how much I use AI, but how well it is governed."
+          },
+          {
+            "id": "AI-1.3",
+            "text": "I therefore do not use AI tools merely as a source of programming assistance or code generation; I approach them through the broader concept of AI-Assisted Software Engineering."
+          }
+        ]
+      },
+      {
+        "id": "AI-2",
+        "title": "AI across the software development lifecycle",
+        "items": [
+          {
+            "id": "AI-2.1",
+            "text": "I use AI not only to generate code but across the lifecycle:",
+            "list": [
+              "analysing existing codebases and implementations",
+              "exploring project structures and architectural patterns",
+              "tracing data flows and component dependencies",
+              "investigating the root causes of defects",
+              "analysing API behaviour and verifying the contracts between APIs and applications",
+              "studying alternatives and evaluating, proposing and comparing solutions, including architectural solutions",
+              "implementing code changes",
+              "verifying application behaviour in the browser with Playwright",
+              "preparing technical reports, documentation and work-continuity records"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "AI-3",
+        "title": "I define the process and specify the work",
+        "items": [
+          {
+            "id": "AI-3.1",
+            "text": "I wrote my own engineering operating process for AI agents: analysis, design, impact analysis, risk analysis, a manual test plan, implementation and self-review — with defined points where my approval is required before moving to the next stage."
+          },
+          {
+            "id": "AI-4.1",
+            "text": "I care about how a technical task is communicated to an AI tool. Instead of generic requests such as \"fix a problem\", \"add a feature\" or \"Fix the issue and make sure it works\", I write detailed, context-aware instructions grounded in the project."
+          },
+          {
+            "id": "AI-4.2",
+            "text": "My instructions set out:",
+            "list": [
+              "the requirements and technical context",
+              "the investigation expected before implementation",
+              "the existing constraints and patterns to follow",
+              "what must not change",
+              "the potential impacts to analyse",
+              "the testing and verification required",
+              "the expected report and documentation"
+            ]
+          },
+          {
+            "id": "AI-4.3",
+            "text": "My aim is to control the quality and reliability of the whole implementation process — not just to get a good answer from the AI — which reduces unsupported assumptions, unnecessary changes and implementation errors."
+          }
+        ]
+      },
+      {
+        "id": "AI-5",
+        "title": "Claude Code as an engineering collaborator — held to evidence",
+        "items": [
+          {
+            "id": "AI-5.1",
+            "text": "I work with Claude Code as I would with an engineer operating inside a structured development process — a technical collaborator, not an independent source of engineering decisions."
+          },
+          {
+            "id": "AI-5.2",
+            "text": "My role:",
+            "list": [
+              "provide the task requirements and project context",
+              "define the engineering principles and implementation constraints",
+              "require investigation before implementation",
+              "review the technical analysis and findings",
+              "make the decisions that need engineering judgement",
+              "authorise implementation within clearly defined boundaries",
+              "require evidence that the implementation works",
+              "review the final output before accepting the work"
+            ],
+            "ordered": true
+          },
+          {
+            "id": "AI-6.1",
+            "text": "I do not assume AI-generated code is correct because it looks logical or because tests passed. I ask for clear evidence, for findings to be separated into verified facts, assumptions and open questions, and for backend behaviour to be tested rather than assumed; I verify the system's behaviour instead of relying on conclusions alone, and request further investigation whenever conclusions are not supported by sufficient evidence."
+          },
+          {
+            "id": "AI-6.2",
+            "text": "I review what the AI produces as I would review a team member's work. When it does not meet the standard — when it hides a problem instead of fixing the real cause, ignores existing shared components, or rests on unverified assumptions — I reject it, sometimes in full, and have it re-investigated or redone properly."
+          }
+        ]
+      },
+      {
+        "id": "AI-7",
+        "title": "I keep the responsibility and the final decision",
+        "items": [
+          {
+            "id": "AI-7.1",
+            "text": "I use the speed and analytical capacity of AI, but I choose the approach, review and approve the changes, approve every change to shared test data, verify the result in the browser myself, and approve and commit the final work myself. The AI accelerates the work; the engineering decisions and the accountability stay with me."
+          },
+          {
+            "id": "AI-8.1",
+            "text": "I take care that AI does not become a source of unnecessary changes, unsupported assumptions or incorrect technical decisions."
+          },
+          {
+            "id": "AI-8.2",
+            "text": "Human engineering judgement, critical thinking and responsibility for the final outcome remain essential."
+          },
+          {
+            "id": "AI-8.3",
+            "text": "AI only adds value when it makes the work faster without making it less correct, less stable or harder to maintain. That is the standard I hold it to."
+          }
+        ]
+      }
+    ]
+  },
+  "Experience": {
+    "title": "Experience",
+    "jobs": [
+      {
+        "id": "CA-1",
+        "company": "unifi Solutions",
+        "location": "Canada (remote)",
+        "dates": "June 2023 to 15 November 2026",
+        "role": {
+          "id": "ID-3",
+          "text": "Frontend Team Lead (since 2025) · Senior Frontend Engineer · System Software Engineer"
+        },
+        "items": [
+          {
+            "id": "CA-1.1",
+            "text": "I led the frontend team and remained a core contributor across the platform's applications."
+          },
+          {
+            "id": "CA-1.2",
+            "text": "I organised the team's daily technical work, reviewed, tested and approved its frontend changes before they moved to QA, and coordinated with the Product Owner, the Backend team and QA on scope and dependencies."
+          },
+          {
+            "id": "CA-1.5",
+            "text": "Alongside my leadership responsibilities I kept contributing to the platform's applications — solving complex technical problems, improving platform stability and code quality, and reducing the risk of changes shared between applications."
+          },
+          {
+            "id": "CA-1.8",
+            "text": "I was the technical owner of the platform's shared component library — described under Core platform engineering."
+          }
+        ]
+      },
+      {
+        "id": "CA-2",
+        "company": "Freelance",
+        "location": "",
+        "dates": "until June 2023",
+        "role": {
+          "text": "Frontend Developer"
+        },
+        "items": [
+          {
+            "id": "CA-2.1",
+            "text": "I worked independently on frontend projects for different clients, alongside my role at eSyncross."
+          }
+        ]
+      },
+      {
+        "id": "CA-3",
+        "company": "eSyncross",
+        "location": "United Arab Emirates (remote)",
+        "dates": "March 2021 to April 2023",
+        "role": {
+          "text": "Mid-Level Frontend Developer"
+        },
+        "items": [
+          {
+            "id": "CA-3.1",
+            "text": "I built, developed and maintained frontend features for the applications as a fully remote mid-level developer, gaining practical experience in developing web applications in a remote working environment."
+          }
+        ]
+      },
+      {
+        "id": "CA-4",
+        "company": "Ramaz",
+        "location": "Turkey (remote)",
+        "dates": "2020 to early 2021",
+        "role": {
+          "text": "Frontend Developer Intern, then Junior Frontend Developer"
+        },
+        "items": [
+          {
+            "id": "CA-4.1",
+            "text": "I started my career while completing my university studies: two months as a frontend developer intern, then nine months as a junior frontend developer."
+          }
+        ]
+      }
+    ],
+    "education": {
+      "id": "CA-5",
+      "title": "Education",
+      "items": [
+        {
+          "id": "CA-5.1",
+          "text": "Bachelor's Degree in Software Engineering — Faculty of Information Technology and Engineering, 2021."
+        }
+      ]
+    },
+    "languages": {
+      "id": "CA-6",
+      "title": "Languages",
+      "items": [
+        {
+          "id": "CA-6.1",
+          "text": "Arabic — native (mother tongue)."
+        },
+        {
+          "id": "CA-6.2",
+          "text": "English — excellent."
+        }
+      ]
+    }
+  },
+  "PortfolioPage": {
+    "title": "Selected work",
+    "metaDescription": {
+      "id": "PR-0.M2",
+      "text": "Three engineering case studies — Base Map, Base Table and Graphic Builder — and selected work on a large multi-application IoT platform."
+    },
+    "projects": [
+      {
+        "id": "PR-1",
+        "title": "Platform-wide input normalization",
+        "items": [
+          {
+            "id": "PR-1.1",
+            "text": "I led a wide technical initiative to make the handling of names and descriptions consistent across around ten applications of the platform, covering 93 different cases."
+          },
+          {
+            "id": "PR-1.2",
+            "text": "The initiative started with an inventory of every form and data write path; then the backend's real behaviour was probed for each case and field, the right handling decided per case, and the changes delivered in batches that are tested and documented."
+          },
+          {
+            "id": "PR-1.3",
+            "text": "I used AI agents under my direction for the investigation and implementation, while I kept the responsibility for analysing the results, making the decisions, and reviewing and approving the changes."
+          },
+          {
+            "id": "PR-1.4",
+            "text": "According to the last project records, 84 of the 93 cases had been delivered; backend gaps found along the way were documented and reported to the backend team, and the work was kept resumable across interruptions."
+          },
+          {
+            "id": "PR-1.5",
+            "text": "It shows how I run a wide technical initiative: system analysis, understanding service behaviour, breaking the work down, managing risk, documentation, and AI used inside a reviewed engineering process."
+          }
+        ]
+      },
+      {
+        "id": "PR-2",
+        "title": "Hands-on feature development (2024–2025)",
+        "items": [
+          {
+            "id": "PR-2.1",
+            "text": "Before AI-assisted work became a core part of my workflow, I built and maintained features across the platform's applications myself during 2024 and 2025, including:",
+            "list": [
+              "building the new Ignite Shield application to replace the old version, including routing between applications",
+              "developing and modifying fleet dispatch routes",
+              "edit and copy for jobs and routes",
+              "map info windows for points of interest and real-time tracking",
+              "real-time vehicle tracking and its related data",
+              "developing and improving drag-and-drop behaviour in reports and dashboards",
+              "patching defects in the `react-grid-layout` library used to build our dashboards and report builders"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "PR-3",
+        "title": "Fleet management and field operations",
+        "items": [
+          {
+            "id": "PR-3.1",
+            "text": "I have worked extensively on the Fleet Management application: dispatch jobs, routes, scheduled jobs, points of interest, real-time tracking and alarm templates."
+          },
+          {
+            "id": "PR-3.2",
+            "text": "This included correcting how coordinates are exchanged between the frontend and the backend, fixing route-stop ordering, and fixing job-scheduling logic."
+          }
+        ]
+      },
+      {
+        "id": "PR-4",
+        "title": "Reports and dashboards",
+        "items": [
+          {
+            "id": "PR-4.1",
+            "text": "I have built and extended report and dashboard features across several applications, including report templates, widgets, drag-and-drop layouts and configurable dashboards."
+          }
+        ]
+      },
+      {
+        "id": "PR-5",
+        "title": "Platform reliability and stability",
+        "items": [
+          {
+            "id": "PR-5.1",
+            "text": "I have handled cross-cutting technical issues that affect wide parts of the platform:",
+            "list": [
+              "session-refresh behaviour",
+              "selecting the right namespace for requests",
+              "permission-based UI",
+              "invalid-ID handling",
+              "form validation behaviour shared by many screens",
+              "shared changes that can affect dozens of screens"
+            ]
+          },
+          {
+            "id": "PR-5.2",
+            "text": "This is the kind of work where a careless change affects dozens of pages; it requires a good understanding of the dependencies between applications and a careful analysis of a change's impact before making it."
+          }
+        ]
+      }
+    ]
+  },
+  "ContactForm": {
+    "sendMessage": "Send Message",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Enter your full name",
+    "email": "Email",
+    "emailPlaceholder": "example@email.com",
+    "message": "Message",
+    "messagePlaceholder": "Write your message here...",
+    "sendButton": "Send Message",
+    "sending": "Sending...",
+    "successMessage": "✅ Message sent successfully!",
+    "errorMessage": "❌ An error occurred while sending.",
+    "invalidEmail": "Please enter a valid email address.",
+    "tooLong": "That message is too long. Please shorten it and try again.",
+    "sendMessageLabel": "Send Message",
+    "contactInfo": "Contact Information",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "locationLabel": "Location",
+    "locationValue": "Damascus, Syria",
+    "quickContact": "Quick Contact",
+    "quickContactDesc": "For quick inquiries and direct conversations",
+    "whatsapp": "WhatsApp",
+    "whatsappLabel": "Contact via WhatsApp",
+    "whatsappMessage": "Hello, I want to get in touch about your work!"
+  },
+  "Footer": {
+    "quickLinks": "Quick Links",
+    "connect": "Connect",
+    "copyright": "Eng Mohammad Alamury.",
+    "madeWith": "Made with",
+    "and": "and",
+    "builtWith": "Built with Next.js & Tailwind CSS"
+  },
+  "Layout": {
+    "skipToContent": "Skip to main content",
+    "backToTop": "Back to top",
+    "switchToLightTheme": "Switch to light theme",
+    "switchToDarkTheme": "Switch to dark theme",
+    "toggleSidebar": "Toggle Sidebar",
+    "toggleLanguage": "Toggle Language",
+    "downloadCv": "Download CV"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has moved.",
+    "backHome": "Back to home",
+    "viewPortfolio": "View portfolio"
+  },
+  "Projects": {
+    "title": "Selected work",
+    "cta": "Read the full project",
+    "items": [
+      {
+        "id": "PR-1",
+        "title": "Platform-wide input normalization",
+        "summary": [
+          {
+            "id": "PR-1.1",
+            "text": "I led a wide technical initiative to make the handling of names and descriptions consistent across around ten applications of the platform, covering 93 different cases."
+          },
+          {
+            "id": "PR-1.4",
+            "text": "According to the last project records, 84 of the 93 cases had been delivered; backend gaps found along the way were documented and reported to the backend team, and the work was kept resumable across interruptions."
+          }
+        ]
+      },
+      {
+        "id": "PR-2",
+        "title": "Hands-on feature development (2024–2025)",
+        "summary": [
+          {
+            "id": "PR-2.1",
+            "text": "Before AI-assisted work became a core part of my workflow, I built and maintained features across the platform's applications myself during 2024 and 2025, including:",
+            "list": [
+              "building the new Ignite Shield application to replace the old version, including routing between applications",
+              "developing and modifying fleet dispatch routes",
+              "edit and copy for jobs and routes",
+              "map info windows for points of interest and real-time tracking",
+              "real-time vehicle tracking and its related data",
+              "developing and improving drag-and-drop behaviour in reports and dashboards",
+              "patching defects in the `react-grid-layout` library used to build our dashboards and report builders"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "PR-3",
+        "title": "Fleet management and field operations",
+        "summary": [
+          {
+            "id": "PR-3.1",
+            "text": "I have worked extensively on the Fleet Management application: dispatch jobs, routes, scheduled jobs, points of interest, real-time tracking and alarm templates."
+          }
+        ]
+      },
+      {
+        "id": "PR-4",
+        "title": "Reports and dashboards",
+        "summary": [
+          {
+            "id": "PR-4.1",
+            "text": "I have built and extended report and dashboard features across several applications, including report templates, widgets, drag-and-drop layouts and configurable dashboards."
+          }
+        ]
+      },
+      {
+        "id": "PR-5",
+        "title": "Platform reliability and stability",
+        "summary": [
+          {
+            "id": "PR-5.1",
+            "text": "I have handled cross-cutting technical issues that affect wide parts of the platform:",
+            "list": [
+              "session-refresh behaviour",
+              "selecting the right namespace for requests",
+              "permission-based UI",
+              "invalid-ID handling",
+              "form validation behaviour shared by many screens",
+              "shared changes that can affect dozens of screens"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Strengths": {
+    "title": "Core strengths — what sets me apart",
+    "items": [
+      {
+        "id": "ST-1",
+        "title": "I lead and I contribute."
+      },
+      {
+        "id": "ST-2",
+        "title": "Analytical problem solving and quality ownership — I investigate before I change."
+      },
+      {
+        "id": "ST-4",
+        "title": "Scalable frontend engineering and shared components."
+      },
+      {
+        "id": "ST-5",
+        "title": "Technical ownership across boundaries."
+      },
+      {
+        "id": "ST-8",
+        "title": "I leave a trail and keep knowledge continuous."
+      }
+    ],
+    "growth": {
+      "title": "How I keep growing",
+      "items": [
+        {
+          "id": "GR-1",
+          "text": "By nature I prefer to understand a problem thoroughly before deciding, even when that takes extra time at the start. This trait helps me reduce risk and avoid superficial solutions."
+        },
+        {
+          "id": "GR-2",
+          "text": "It can also be a limitation: my strong focus on reducing risk and avoiding unintended consequences can make the investigation phase longer than a task needs, or delay a decision. I recognise this as an area that needs continuous attention."
+        },
+        {
+          "id": "GR-3",
+          "text": "I therefore work on keeping the depth of analysis proportional to the complexity, impact and risk of each task, and on balancing engineering precision with delivery speed — because effective engineering is not only finding the most technically sound solution, but delivering the right solution at the right time."
+        },
+        {
+          "id": "GR-4",
+          "text": "I am also improving parts of my daily practice: smaller, clearly described commits — a habit that is easy to let slip under delivery pressure, and one where a lead's habits set the example for the team — along with better documentation and handover methods, and changes that are easier to review and trace."
+        },
+        {
+          "id": "GR-5",
+          "text": "Professional growth does not mean having every answer; it means being able to assess my strengths and the areas that need improvement, and working on them continuously."
+        }
+      ]
+    }
+  },
+  "Platform": {
+    "title": "Core platform engineering",
+    "intro": [
+      {
+        "id": "PE-1",
+        "text": "Alongside leading the team, I acted as the technical owner of the platform's shared component library — the base components its applications are built on. In practice, changes to these components went through my assessment: I investigated the reported problem, judged its impact on every application that depends on the component, and decided the solution — implementing it myself or guiding the developer who did."
+      },
+      {
+        "id": "PE-2",
+        "text": "The repository history reflects this work: I wrote most of the library's current code."
+      },
+      {
+        "id": "PE-3",
+        "text": "The three contributions below are a small part of that work, chosen because they show the kind of engineering it involves: a map component built on Google Maps for location and fleet screens, the data table behind the platform's list pages, and a 3D builder that links models of building equipment to readings from real devices."
+      }
+    ],
+    "cardCta": "Read the case study",
+    "cards": [
+      {
+        "id": "CS-1",
+        "slug": "base-map",
+        "title": "Base Map",
+        "tagline": {
+          "id": "CS-1.0",
+          "text": "A shared React component built on the Google Maps JavaScript API that I designed and owned: status clustering, live position updates, distance-based trip playback, custom drawing tools and coordinate search."
+        },
+        "items": [
+          {
+            "id": "CS-1.F1",
+            "label": "Role",
+            "text": "Designer, main author and owner"
+          },
+          {
+            "id": "CS-1.F3",
+            "label": "Scale",
+            "text": "About 6,000 lines of TypeScript · 38 configuration options · a 17-method programmatic interface"
+          }
+        ]
+      },
+      {
+        "id": "CS-2",
+        "slug": "base-table",
+        "title": "Base Table",
+        "tagline": {
+          "id": "CS-2.0",
+          "text": "The shared table component behind the platform's list pages. I took it over in an early form and developed it into a server-driven, cache-backed list layer with persistent filters, server-side sorting, display and edit modes, a card view and bulk actions."
+        },
+        "items": [
+          {
+            "id": "CS-2.F1",
+            "label": "Role",
+            "text": "Main developer and technical owner from late 2024 to November 2026 — author of about two-thirds of the current code"
+          },
+          {
+            "id": "CS-2.F3",
+            "label": "Scale",
+            "text": "Imported by 155 files across 11 applications · 46 configuration options · a 5-method programmatic interface"
+          }
+        ]
+      },
+      {
+        "id": "CS-3",
+        "slug": "graphic-builder",
+        "title": "Graphic Builder",
+        "tagline": {
+          "id": "CS-3.0",
+          "text": "A browser-based 3D tool in which engineers model an asset's air-handling system and link each component to a real device in the building-management system. I developed it from the Product Owner's prototype into the feature delivered to the client."
+        },
+        "items": [
+          {
+            "id": "CS-3.F1",
+            "label": "Role",
+            "text": "Developer of the feature from prototype to delivery"
+          },
+          {
+            "id": "CS-3.F3",
+            "label": "Scale",
+            "text": "5 duct shapes · 10 component types · an inspector for each type"
+          }
+        ]
+      }
+    ]
+  },
+  "CaseStudies": {
+    "eyebrow": "Case study",
+    "backLabel": "Back to selected work",
+    "othersTitle": "Other case studies",
+    "factsTitle": "At a glance",
+    "gallery": {
+      "label": "Screenshots",
+      "prev": "Previous screenshot",
+      "next": "Next screenshot",
+      "goTo": "Screenshot {n} of {total}"
+    },
+    "sourceNotice": {
+      "id": "CS-0",
+      "text": "Source code: property of unifi Solutions; not publicly available."
+    },
+    "items": [
+      {
+        "id": "CS-1",
+        "slug": "base-map",
+        "title": "Base Map — the platform's shared map and fleet-tracking component",
+        "tagline": {
+          "id": "CS-1.0",
+          "text": "A shared React component built on the Google Maps JavaScript API that I designed and owned: status clustering, live position updates, distance-based trip playback, custom drawing tools and coordinate search."
+        },
+        "metaTitle": {
+          "id": "CS-1.M1",
+          "text": "Base Map — shared React map component"
+        },
+        "metaDescription": {
+          "id": "CS-1.M2",
+          "text": "A shared React map component on the Google Maps JavaScript API that I designed and owned: clustering, live positions, trip playback and drawing tools."
+        },
+        "images": [
+          {
+            "id": "CS-1.I1",
+            "alt": "Real-time tracking: the vehicle list with live speed and mileage beside the map, with status filters, clusters and vehicle markers."
+          },
+          {
+            "id": "CS-1.I2",
+            "alt": "A vehicle profile: the vehicle's details beside a map showing its route and current position."
+          },
+          {
+            "id": "CS-1.I3",
+            "alt": "Creating a route, step one: the route name and two points entered by coordinates, about 150 km apart."
+          },
+          {
+            "id": "CS-1.I4",
+            "alt": "Step two: a namespace selected and the first of three suggested routes drawn along the roads, with its duration and distance."
+          },
+          {
+            "id": "CS-1.I5",
+            "alt": "The last suggested route selected instead, following a visibly different path and a longer distance."
+          },
+          {
+            "id": "CS-1.I6",
+            "alt": "A circular geofence drawn on the map by press and drag; its centre and radius fill the form automatically."
+          },
+          {
+            "id": "CS-1.I7",
+            "alt": "A polygon geofence drawn by clicking its corners on the map; each corner's coordinates fill the form automatically."
+          }
+        ],
+        "facts": [
+          {
+            "id": "CS-1.F1",
+            "label": "Role",
+            "text": "Designer, main author and owner"
+          },
+          {
+            "id": "CS-1.F2",
+            "label": "Period",
+            "text": "2025 to November 2026"
+          },
+          {
+            "id": "CS-1.F3",
+            "label": "Scale",
+            "text": "About 6,000 lines of TypeScript · 38 configuration options · a 17-method programmatic interface"
+          },
+          {
+            "id": "CS-1.F4",
+            "label": "Stack",
+            "text": "React, TypeScript, Google Maps JavaScript API (geometry, places, geocoding), @react-google-maps/api, MarkerClusterer, TanStack React Query, MUI, Highcharts"
+          }
+        ],
+        "sections": [
+          {
+            "id": "CS-1.S1",
+            "title": "Starting point",
+            "items": [
+              {
+                "id": "CS-1.1",
+                "text": "I started Base Map in February 2025 for the new Fleet Management application. Within that month it had its control system, status markers, clustering, live position updates, routes, points of interest, geofences with an editor, and trip playback with alarms."
+              },
+              {
+                "id": "CS-1.2",
+                "text": "Over the following year I extended it as more applications adopted it, and in January 2026 I moved it into the platform's shared component library."
+              }
+            ]
+          },
+          {
+            "id": "CS-1.S2",
+            "title": "What it is",
+            "items": [
+              {
+                "id": "CS-1.3",
+                "text": "Base Map does not replace Google Maps. It is a React component built on the Google Maps JavaScript API that packages the map and fleet capabilities the platform's screens need behind one configurable interface. Each screen turns on only what it uses: a location field needs a single draggable pin, while a fleet screen needs clustering, live updates and playback. Every capability is opt-in through configuration, so adding a feature for one application does not change another application's behaviour."
+              },
+              {
+                "id": "CS-1.4",
+                "text": "Pages can also drive the map from their own logic through a programmatic interface — centring, zooming, fitting the view to a set of points, switching drawing modes and controlling playback."
+              }
+            ]
+          },
+          {
+            "id": "CS-1.S3",
+            "title": "What I built",
+            "items": [
+              {
+                "id": "CS-1.5",
+                "lead": "Status markers and pie-chart clusters.",
+                "text": "Marker icons are generated at runtime as SVG — a disc in the asset's status colour with its type pictogram, turned to the vehicle's heading — for 27 asset and vehicle types. When markers are clustered, each cluster is drawn as a pie chart of the statuses inside it, with the total in the centre, so an operator can see at a glance how the assets in an area are split between statuses such as moving, idle or in alarm."
+              },
+              {
+                "id": "CS-1.6",
+                "lead": "Live position updates.",
+                "text": "The consuming pages receive live positions over WebSockets and pass them to the map. Base Map applies each update directly to the existing Google Maps marker objects — position, status icon and the attached job info window — instead of re-rendering its React tree on every message."
+              },
+              {
+                "id": "CS-1.7",
+                "lead": "Distance-based trip playback.",
+                "text": "A vehicle's or dispatch job's history over a chosen date range can be replayed. The playback engine works by distance: it accumulates distances along the recorded path with spherical geometry and interpolates the vehicle's position between recorded points, so it moves along the real path at a steady speed. The path is densified to about one point every ten metres, which makes seeking on the timeline precise."
+              },
+              {
+                "id": "CS-1.8",
+                "text": "Playback has pause, resume and replay, speeds from 1× to 50×, a timeline that can be clicked or dragged to seek with alarm markers placed on it, alarm pins on the map that open the alarm's details, and the option to replay a single trip highlighted over the dimmed full history. Each page chooses which playback controls it shows."
+              },
+              {
+                "id": "CS-1.9",
+                "lead": "Drawing and editing geofences.",
+                "text": "Zones can be drawn as circles — press and drag, with the radius computed by spherical distance — or as polygons, by clicking the corners and double-clicking to finish. Existing zones can be edited: a circle's radius is converted to the form's unit (metres, kilometres or miles), and a polygon's corners can be dragged."
+              },
+              {
+                "id": "CS-1.10",
+                "lead": "Address and coordinate search.",
+                "text": "Address search uses Google Places autocomplete. Coordinates can be typed in decimal form (24.7, 46.6) or in degrees, minutes and seconds (24°42'36\"N 46°40'30\"E); both are validated and range-checked. Where a screen enables it, typing a coordinate selects that exact point, as if the user had clicked the map there."
+              },
+              {
+                "id": "CS-1.11",
+                "lead": "Configurable controls.",
+                "text": "Each page declares which controls it shows — search, zoom, full screen, map type, drawing tools, a geofence list and playback — and where and in what order, across 13 positions around the map. Empty control areas let clicks pass through to the map underneath."
+              },
+              {
+                "id": "CS-1.12",
+                "lead": "Routes and theme.",
+                "text": "Planned routes are drawn along the roads from the backend's encoded polylines, with start, checkpoint and end markers, and dispatch jobs can switch between the planned and the actual route. The map follows the application's dark mode with a dedicated dark style."
+              }
+            ]
+          },
+          {
+            "id": "CS-1.S4",
+            "title": "Where it runs",
+            "items": [
+              {
+                "id": "CS-1.13",
+                "text": "Base Map is imported by 56 files across seven applications. About 50 of them are screens that render the map; the others reuse parts of it, such as its styles or its timeline slider. Different screens use different parts of the component:",
+                "list": [
+                  "Fleet Management: live fleet tracking, vehicle trip playback, dispatch jobs and their routes, route management, points of interest, geofences and alarms",
+                  "Assets Watch: the live map overview, geofences and alarm templates",
+                  "Asset Management and Device Management: asset, device and gateway locations, and location pickers in the editors through a shared location form field",
+                  "Ignite Meter: the dashboard map; Ignite Shield: asset location maps and the Asset Map report widget",
+                  "the platform's public asset-location page: a shareable view of an asset's location that updates live"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "CS-1.S5",
+            "title": "Engineering challenges",
+            "items": [
+              {
+                "id": "CS-1.17",
+                "lead": "Replacing a retired Google Maps library without breaking its users.",
+                "text": "When Google retired the Drawing library of the Maps JavaScript API, I rebuilt circle and polygon drawing on the map's own events, behind the same interface the old drawing manager exposed, so the screens that used it did not have to change."
+              },
+              {
+                "id": "CS-1.18",
+                "lead": "Finding the real cause of a subtle bug.",
+                "text": "Cluster colours sometimes stayed out of date until the user zoomed. The cause was ordering: the clusterer reads marker icons only when it builds clusters, and new markers were added before their icons were set. Repainting the clusters when markers change, and keying markers by identity so a marker is never reused for a different asset, fixed it — and both behaviours are now covered by tests."
+              }
+            ]
+          }
+        ],
+        "credit": {
+          "id": "CS-1.C",
+          "label": "Credit",
+          "text": "Two parts were contributed by colleagues: the speed and network charts panel shown during playback, and polygon corner editing."
+        }
+      },
+      {
+        "id": "CS-2",
+        "slug": "base-table",
+        "title": "Base Table — the shared data table behind the platform's list pages",
+        "tagline": {
+          "id": "CS-2.0",
+          "text": "The shared table component behind the platform's list pages. I took it over in an early form and developed it into a server-driven, cache-backed list layer with persistent filters, server-side sorting, display and edit modes, a card view and bulk actions."
+        },
+        "metaTitle": {
+          "id": "CS-2.M1",
+          "text": "Base Table — shared React data table"
+        },
+        "metaDescription": {
+          "id": "CS-2.M2",
+          "text": "The shared data table behind the platform's list pages, which I took over in an early form and developed into a server-driven, cache-backed list layer."
+        },
+        "images": [
+          {
+            "id": "CS-2.I1",
+            "alt": "Table view: search, filters, Excel export and the card-view switch above a server-paged list of alarms with status badges."
+          },
+          {
+            "id": "CS-2.I2",
+            "alt": "The same list in card view, four cards per row."
+          },
+          {
+            "id": "CS-2.I3",
+            "alt": "The filters panel with the expense-type, cost-range and recipient-type filters expanded."
+          },
+          {
+            "id": "CS-2.I4",
+            "alt": "Bulk selection: rows ticked and the floating bar offering to delete the selected records."
+          },
+          {
+            "id": "CS-2.I5",
+            "alt": "Edit mode: the table as a bulk editor, with text, select and date cell editors and a country list open."
+          },
+          {
+            "id": "CS-2.I6",
+            "alt": "The location dialog: a place found through search and a pin dropped on the map."
+          },
+          {
+            "id": "CS-2.I7",
+            "alt": "After a location is confirmed, the row's Country, City and Address fill in automatically. The blue outline was added to this screenshot to highlight those fields; it is not part of the application's styling.",
+            "note": "The blue outline was added to this screenshot to highlight those fields; it is not part of the application's styling."
+          },
+          {
+            "id": "CS-2.I8",
+            "alt": "The same component on a phone: alarms as compact rows with the toolbar and pager."
+          }
+        ],
+        "facts": [
+          {
+            "id": "CS-2.F1",
+            "label": "Role",
+            "text": "Main developer and technical owner from late 2024 to November 2026 — author of about two-thirds of the current code"
+          },
+          {
+            "id": "CS-2.F2",
+            "label": "Period",
+            "text": "2024 to November 2026"
+          },
+          {
+            "id": "CS-2.F3",
+            "label": "Scale",
+            "text": "Imported by 155 files across 11 applications · 46 configuration options · a 5-method programmatic interface"
+          },
+          {
+            "id": "CS-2.F4",
+            "label": "Stack",
+            "text": "React, TypeScript, MUI X Data Grid Pro, TanStack React Query, MUI, framer-motion"
+          }
+        ],
+        "sections": [
+          {
+            "id": "CS-2.S1",
+            "title": "Starting point",
+            "items": [
+              {
+                "id": "CS-2.1",
+                "text": "When I started working on Base Table in September 2024, colleagues had built an early version of about 1,900 lines: a Data Grid Pro table with row actions, a simple filter drawer, a switch between table and grid view, and a basic grid view that loaded more cards on scroll. It had no editing, no bulk selection, no saved filters, no server-side sorting and no shared cache."
+              }
+            ]
+          },
+          {
+            "id": "CS-2.S2",
+            "title": "My responsibility",
+            "items": [
+              {
+                "id": "CS-2.2",
+                "text": "From late 2024 I took over the component's development and became its technical owner. By November 2026 I was the author of about two-thirds of its code and decided how it changed, because a regression in the table is a regression on every list page that uses it: new capabilities are opt-in and backward-compatible, and each change is mapped against all of its consumers before it is made."
+              }
+            ]
+          },
+          {
+            "id": "CS-2.S3",
+            "title": "What I built",
+            "items": [
+              {
+                "id": "CS-2.3",
+                "lead": "One source of truth for list data.",
+                "text": "In 2025 I moved the table and the shared InfiniteScroll component from local state onto the TanStack React Query cache. The table reads its rows from the same cache entry as the page's query — with the tenant namespace in the cache key — so a page can update or remove a row in place without refetching the list. The change touched 149 files: I updated every page that used the two components as part of it. Paging, sorting, in-place edits and background refreshes all work on that one cache entry, which keeps them consistent."
+              },
+              {
+                "id": "CS-2.4",
+                "lead": "Server-side sorting.",
+                "text": "Sorting moved from the browser to the API, with multi-column sort strings, including a workaround for a Data Grid behaviour in which clearing a column's sort reports an empty sort state."
+              },
+              {
+                "id": "CS-2.5",
+                "lead": "Filters that persist.",
+                "text": "I rebuilt the filter drawer — date, number range, fixed options and options loaded from an API — and added the option to keep the active filters in the URL, so a filtered view can be bookmarked or shared, or in the browser's local storage. In 2026 I rewrote the API-loaded filter options with paging, debounced search, a retry on errors and a guard against out-of-date results, covered by tests."
+              },
+              {
+                "id": "CS-2.6",
+                "lead": "Display and edit modes.",
+                "text": "I introduced the edit mode: the same table switches from display to row-level editing, with five built-in cell editors — text, date, select, autocomplete and switch — and a slot for a custom editor. I then refactored the platform's bulk-editor pages on top of it."
+              },
+              {
+                "id": "CS-2.7",
+                "lead": "Card view, rebuilt.",
+                "text": "I rebuilt the card view and wrote most of the current shared InfiniteScroll component it runs on, so the same configuration renders either the data table or a responsive card grid — four cards per row on wide screens down to one on phones — that loads more as you scroll."
+              },
+              {
+                "id": "CS-2.8",
+                "lead": "Bulk actions.",
+                "text": "I added the first bulk-selection mode in 2024; the floating bulk-action bar used today was developed with a teammate, and in 2026 I added per-row eligibility, so rows that cannot take an action cannot be selected."
+              },
+              {
+                "id": "CS-2.9",
+                "lead": "Details that make a list page behave correctly:",
+                "text": "different messages for \"there is no data yet\" and \"nothing matches your filters\"; tooltips only on cells whose text is cut off; expandable detail rows; row actions whose disabled state can explain why, which pages use for permission messages; and a reduced set of columns on small screens."
+              },
+              {
+                "id": "CS-2.10",
+                "lead": "Robustness at the grid boundary.",
+                "text": "I fixed a race in which the table jumped back to page one while the next page was loading, and tuned the grid's virtualization for large pages."
+              }
+            ]
+          },
+          {
+            "id": "CS-2.S4",
+            "title": "The result today",
+            "items": [
+              {
+                "id": "CS-2.11",
+                "text": "A single component that gives a page a complete, server-driven list — paging, sorting, filtering that can persist, table or card views, display and edit modes, row and bulk actions, and in-place cache updates — by configuration rather than re-implementation."
+              }
+            ]
+          },
+          {
+            "id": "CS-2.S5",
+            "title": "Where it runs",
+            "items": [
+              {
+                "id": "CS-2.12",
+                "text": "Base Table is imported by 155 files across 11 applications and rendered in about 140 places in the production code: Fleet Management, Ignite Shield, Device Management, IBMS, Rule Engine, Tenant Management, Ignite Meter, Assets Watch, Asset Management, Dashboard Builder and Super Admin."
+              }
+            ]
+          }
+        ],
+        "credit": {
+          "id": "CS-2.C",
+          "label": "Credit",
+          "text": "The early version of the component — including its preset library of row actions, its skeleton loading, the original grid view and the first version of the InfiniteScroll component — came from colleagues' work."
+        }
+      },
+      {
+        "id": "CS-3",
+        "slug": "graphic-builder",
+        "title": "Graphic Builder — a 3D builder for HVAC systems, linked to device readings",
+        "tagline": {
+          "id": "CS-3.0",
+          "text": "A browser-based 3D tool in which engineers model an asset's air-handling system and link each component to a real device in the building-management system. I developed it from the Product Owner's prototype into the feature delivered to the client."
+        },
+        "metaTitle": {
+          "id": "CS-3.M1",
+          "text": "Graphic Builder — 3D HVAC builder"
+        },
+        "metaDescription": {
+          "id": "CS-3.M2",
+          "text": "A browser-based 3D tool for modelling air-handling systems linked to real devices, developed from the Product Owner's prototype into a delivered feature."
+        },
+        "images": [
+          {
+            "id": "CS-3.I1",
+            "alt": "The Graphic Builder editor with a 3D air-handling system of ducts, fans, coils and sensors."
+          },
+          {
+            "id": "CS-3.I2",
+            "alt": "A fan selected in the 3D scene, with the Inspector showing its name, the device reading it is linked to, its mount position and its position along the duct."
+          },
+          {
+            "id": "CS-3.I3",
+            "alt": "The same system in view mode, with the latest device readings — CO₂, pressure, temperature and heating output — shown above each component."
+          }
+        ],
+        "facts": [
+          {
+            "id": "CS-3.F1",
+            "label": "Role",
+            "text": "Developer of the feature from prototype to delivery"
+          },
+          {
+            "id": "CS-3.F2",
+            "label": "Period",
+            "text": "February to May 2026"
+          },
+          {
+            "id": "CS-3.F3",
+            "label": "Scale",
+            "text": "5 duct shapes · 10 component types · an inspector for each type"
+          },
+          {
+            "id": "CS-3.F4",
+            "label": "Stack",
+            "text": "React, TypeScript, three.js, React Three Fiber, drei, Zustand, TanStack React Query, MUI"
+          }
+        ],
+        "sections": [
+          {
+            "id": "CS-3.S1",
+            "title": "Starting point",
+            "items": [
+              {
+                "id": "CS-3.1",
+                "text": "The feature was requested by a client of the platform. Our Product Owner prepared an initial prototype to communicate the concept, the requirements and the design agreed with the client: a 3D scene with straight, L-shaped and T-shaped duct pieces, models for fans, coils, a damper, a humidity control and four types of sensor, a simple editor and viewer, and saving in the browser. Its readings were values typed into the editor; it had no connection to the platform's data."
+              }
+            ]
+          },
+          {
+            "id": "CS-3.S2",
+            "title": "My responsibility",
+            "items": [
+              {
+                "id": "CS-3.2",
+                "text": "I then took responsibility for building the actual feature and developed it myself between February and May 2026, using the prototype as the specification and the starting point. All of the feature's development after the prototype is mine."
+              }
+            ]
+          },
+          {
+            "id": "CS-3.S3",
+            "title": "What I built",
+            "items": [
+              {
+                "id": "CS-3.3",
+                "lead": "The missing models.",
+                "text": "I added the Cross and Y-junction duct pieces and the CO₂ sensor. The duct pieces are generated vertex by vertex as custom three.js geometry, with wall thickness, normals and texture coordinates; the Y junction, with its arms 120° apart, needed its geometry worked out by hand."
+              },
+              {
+                "id": "CS-3.4",
+                "lead": "Connection and positioning.",
+                "text": "I resolved the problems in how duct pieces attach to each other's open ends and in how components such as fans, coils and dampers are positioned and oriented inside the ducts, and I reworked the move and rotate controls."
+              },
+              {
+                "id": "CS-3.5",
+                "lead": "Readings from real devices.",
+                "text": "Every component can be linked to an endpoint of a real device in the building-management system, and its latest reading drives what the model shows: sensor values with their units normalised and coloured by range — CO₂ levels, for example — and fans that stop or run at low, medium or high speed according to the device's speed setting. In the building-management application the readings are refreshed automatically every minute."
+              },
+              {
+                "id": "CS-3.6",
+                "lead": "Saved on the platform, used in two applications.",
+                "text": "Projects are saved to the platform's backend instead of the browser. The same 3D scene works as a full-screen editor in the Asset Management application and as a read-only view in the asset profile of the building-management application, and device data is loaded only for assets linked to that application."
+              },
+              {
+                "id": "CS-3.7",
+                "lead": "A maintainable structure.",
+                "text": "I split the single state store into ten focused slices and the large properties panel into a dedicated inspector for each component type, and moved the styling from separate stylesheets onto the platform's MUI theme, including dark mode."
+              },
+              {
+                "id": "CS-3.8",
+                "lead": "Resilience in the browser.",
+                "text": "The editor recovers when the browser loses its WebGL context, an error boundary contains failures inside the 3D canvas, and a built-in performance overlay — frame rate, draw calls and triangles — helps diagnose heavy scenes."
+              }
+            ]
+          },
+          {
+            "id": "CS-3.S4",
+            "title": "The result today",
+            "items": [
+              {
+                "id": "CS-3.9",
+                "text": "A 3D modelling tool inside the platform: five duct shapes (straight, L, T, cross and Y); ten component types — a fan, cooling and heating coils, a damper, a humidity control, and temperature, humidity, pressure, smoke and CO₂ sensors; an inspector for every component; projects saved on the platform; and device readings shown on the models."
+              }
+            ]
+          },
+          {
+            "id": "CS-3.S5",
+            "title": "Where it runs",
+            "items": [
+              {
+                "id": "CS-3.10",
+                "text": "It was delivered in 2026 to the client who requested it, deployed to that client's dedicated white-label environment. It is a client-exclusive feature, not part of the platform's standard offering."
+              }
+            ]
+          }
+        ],
+        "credit": {
+          "id": "CS-3.C",
+          "label": "Credit",
+          "text": "The initial prototype — including the straight, L and T duct pieces, the original component models, the first editor and viewer, and project export and import — was created by the Product Owner."
+        }
+      }
+    ]
+  }
+}
